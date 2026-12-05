@@ -1,0 +1,26 @@
+# Gradle / Android / Kotlin
+.gradle/
+build/
+app/build/
+.kotlin/
+local.properties
+*.iml
+
+# IDE / OS
+.idea/
+.DS_Store
+
+# Heap dumps & local binaries
+*.hprof
+bin/
+
+# Server runtime data & audio evidence
+server/evidence/
+server/sessions.json
+__pycache__/
+*.pyc
+
+# Documentation & screenshots (source-code-only repo)
+*.docx
+*.pdf
+HerSafety_Screenshots/

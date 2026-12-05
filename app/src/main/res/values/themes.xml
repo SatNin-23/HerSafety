@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Theme.HavenSafety" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1A1110</item>
+        <item name="android:windowBackground">#121212</item>
+    </style>
+
+    <!-- Full screen incoming call simulator theme -->
+    <style name="Theme.HavenSafety.FullScreenCall" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#0B0F19</item>
+    </style>
+</resources>
