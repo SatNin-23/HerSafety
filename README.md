@@ -1,4 +1,4 @@
-# HerSafety (`HavenSafety`)
+# HerSafety
 
 **HerSafety** is a personal safety Android application built with Kotlin and Jetpack Compose, paired with a lightweight Python telemetry relay server and a live web tracker for guardians.
 
